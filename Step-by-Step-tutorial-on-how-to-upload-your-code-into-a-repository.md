@@ -1,6 +1,6 @@
 # **Here's a step by step guide on how to upload a file onto a GitHub repository** 
 
-In the previous file you learnt on how to create a new GitHub account, now let's learn on how to upload your first code into a GitHub repository.
+In the previous tutorial you learnt on how to create a new GitHub account, now let's learn on how to upload your first code into a GitHub repository.
 ___
 **Step[0]** - Once the account has been created you must send your username along with team ID to one of the mentors. Once that has been done you can proceed onto the next step.
 In case you are yet to create an account, you can [click here](https://github.com/captainion2119/essential_docs/wiki/A-Step-by-Step-Tutorial-on-Creating-a-GitHub-Account.#how-to-make-an-account) for a quick guide in creating a new GitHub account
