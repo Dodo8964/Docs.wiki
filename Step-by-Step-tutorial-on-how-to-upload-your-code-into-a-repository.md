@@ -1,4 +1,4 @@
-# **Steps to upload a file onto a GitHub repository** 
+# **Here's a step by step guide on how to upload a file onto a GitHub repository** 
 
 In the previous file you learnt on how to create a new GitHub account, now let's learn on how to upload your first code into a GitHub repository.
 ___
